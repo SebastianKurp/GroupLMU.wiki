@@ -1,4 +1,5 @@
-**Welcome to the GroupLMU wiki!  Click any of the links to access their content:**
+# **Welcome to the GroupLMU wiki!**
+## Click any of the links to access their content:
 
 How to use the program
 
