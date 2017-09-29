@@ -7,4 +7,4 @@
 
 [System Requirements](https://github.com/SebastianKurp/GroupLMU/wiki/System-Requirements)
 
-[System Outline/Heirarchy]((https://github.com/SebastianKurp/GroupLMU/wiki/System-Outline)
+[System Outline/Heirarchy](https://github.com/SebastianKurp/GroupLMU/wiki/System-Outline)
