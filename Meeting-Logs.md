@@ -15,10 +15,15 @@ Potential of Github.io for the website
 Maybe make everything cats?
 Discuss saving unique notes to unique users
 Front end discussion - what should the look be?
+
 Cat: Looking into firebase, 404 pages
+
 Abdul: creating icons, topological sort
+
 Sebastian: front end, nav bar, creating a better interface
+
 Eva: UML diagram, documenting website usage, general front end
+
 Paul: front end updates
 
 **Final Release Meeting 10/14**
