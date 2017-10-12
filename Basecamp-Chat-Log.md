@@ -1,3 +1,5 @@
+Record of what was discussed on Basecamp from September 26-October 18 2017
+
 Late September:
 
 	Decide which code base to use
