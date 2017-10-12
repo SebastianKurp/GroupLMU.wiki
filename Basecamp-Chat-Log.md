@@ -29,5 +29,3 @@ Late September:
 Early October
 
 Mid October
-
-Late October
