@@ -30,4 +30,42 @@ Late September:
 
 Early October
 
+	Hash together .py files, front end
+
+	Got feedback from Nieky
+
+	everyone figruing out how to use Localhost
+
+	Front end functional, though not adaptive
+
+	Cat, Abdul, and Eva met October 4th to duscuss current functionality
+
+	Everyone changed their icons to cats
+
+	Begin adding icons
+
+	Add sign up/login functions
+
+	Cat, Eva, and Abdul met Friday the 6th to check in before class
+
+	Discussed ideal way to run program using npm/localhost
+
+	Cat, Eva, and Paul met Saturday the 7th to film prototype checkin
+
+	Note creation, mention tracking implemented
+	
 Mid October
+
+	404 page created
+
+	Decide to forego Firebase, maybe Heroku?
+
+	Login and highlighting work
+
+	Sebastian working more on front end
+
+	Abdul created the final video
+
+	maybe use PyUnit to test?
+
+	creating urls
