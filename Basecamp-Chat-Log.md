@@ -69,3 +69,15 @@ Mid October
 	maybe use PyUnit to test?
 
 	creating urls
+
+	EverCat logos created
+	
+	Everyone on same page front end wise
+	
+	Cat makes Search and Login work
+
+	Cat struggles with heroku
+
+	Eva works on CSS
+	
+	A lot of merge conflicts and front end weirdness
