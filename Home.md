@@ -13,3 +13,5 @@
 
 [Process + Project Overview](https://github.com/SebastianKurp/GroupLMU/wiki/Process---Project-Overview)
 
+[Get Started](https://github.com/SebastianKurp/GroupLMU/wiki/Get-Started)
+
