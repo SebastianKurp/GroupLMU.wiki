@@ -1,7 +1,1 @@
-**Main.py**
-
-**Search.py**
-
-**Notes.py**
-
-**Too-Many-Cats.txt**
+Please refer to CRC folder in Git repo for updated program outline.
