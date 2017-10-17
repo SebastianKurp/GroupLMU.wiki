@@ -32,6 +32,3 @@ Sebastian: front end, nav bar, creating a better interface
 Eva: UML diagram, documenting website usage, general front end
 
 Paul: front end updates
-
-**Final Release Meeting 10/14**
-
