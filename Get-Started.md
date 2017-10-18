@@ -1,7 +1,7 @@
 Once you have the codebase cloned and have run `python mangage.py runserver` successfully, you can get started.
 The following is a guide on how to use our key features.
 
-1. Navigate to: http://127.0.0.1:8000/notes/signup/
+1. Navigate to: http://127.0.0.1:8000/notes/signup/   OR  on our [static site](http://evercat2.pdu95b9ven.us-east-2.elasticbeanstalk.com/notes/signup/)
 
 2. Sign up as you normally would
 
@@ -19,4 +19,4 @@ The following is a guide on how to use our key features.
 
 9. Your note will be displayed
 
-10. Go to http://127.0.0.1:8000/notes/ to see all your notes, where you can delete or edit any note you create
+10. Go to http://127.0.0.1:8000/notes/  or our [static site](http://evercat2.pdu95b9ven.us-east-2.elasticbeanstalk.com/notes/) to see all your notes, where you can delete or edit any note you create
