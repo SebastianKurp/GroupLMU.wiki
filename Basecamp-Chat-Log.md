@@ -81,3 +81,5 @@ Mid October
 	Eva works on CSS
 	
 	A lot of merge conflicts and front end weirdness
+        
+        Finishing touches, making sure DB is good
